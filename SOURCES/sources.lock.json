@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "typogrify-2.0.7.tar.gz",
+      "gost12": "99a5e5d82a273ff905253e29b702a1c9da9116aa903b1fe18194696d2c2b3bc8",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "typogrify-2.0.7.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/t/typogrify/typogrify-2.0.7.tar.gz",
+      "sha256": "8be4668cda434163ce229d87ca273a11922cb1614cb359970b7dc96eed13cb38",
+      "size": 12903,
+      "token": "https://files.pythonhosted.org/packages/source/t/typogrify/typogrify-2.0.7.tar.gz",
+      "wanted": "typogrify-2.0.7.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-typogrify",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.0.7-1",
+    "name": "python3-typogrify",
+    "release": "1",
+    "version": "2.0.7"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-typogrify.spec",
+    "gost12": "c99552c9d4a59b545620871047ad37c0a9f78ed7bfb1d023a7fb820e36599faa",
+    "preprocessed_sha256": "665a5b4dd2cc92301cc892a1b60411ab9dd23ec1b3d964af1c646b8650ecf3f0",
+    "sha256": "e50e0afef6efa726334765610c5b26b0e5876c0da269b9b4d36fc4bc511a0523"
+  }
+}

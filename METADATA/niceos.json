@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-typogrify:python3-typogrify:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-smartypants",
+      "python3-wheel"
+    ],
+    "Requires": [
+      "python3-smartypants >= 2.0.1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/typogrify@2.0.7",
+    "purl_rpm": "pkg:rpm/python3-typogrify@2.0.7-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "typogrify",
+      "version": "2.0.7"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d4d30037d1381a88a9579547ca5c55a75b708a03a3440ea96c4ad669044f5759",
+  "metadata_format": 2,
+  "package_dir": "python3-typogrify",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-typogrify.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "typogrify-2.0.7.tar.gz",
+        "gost12": "99a5e5d82a273ff905253e29b702a1c9da9116aa903b1fe18194696d2c2b3bc8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "typogrify-2.0.7.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/t/typogrify/typogrify-2.0.7.tar.gz",
+        "sha256": "8be4668cda434163ce229d87ca273a11922cb1614cb359970b7dc96eed13cb38",
+        "size": 12903,
+        "token": "https://files.pythonhosted.org/packages/source/t/typogrify/typogrify-2.0.7.tar.gz",
+        "wanted": "typogrify-2.0.7.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0.7-1",
+    "gost12": "c99552c9d4a59b545620871047ad37c0a9f78ed7bfb1d023a7fb820e36599faa",
+    "license": "BSD-3-Clause AND MIT",
+    "name_tag": "python3-typogrify",
+    "preprocessed_sha256": "665a5b4dd2cc92301cc892a1b60411ab9dd23ec1b3d964af1c646b8650ecf3f0",
+    "release": "1",
+    "sha256": "e50e0afef6efa726334765610c5b26b0e5876c0da269b9b4d36fc4bc511a0523",
+    "summary": "Typographical enhancements for web typography in Python",
+    "url": "https://pypi.org/project/typogrify/",
+    "version": "2.0.7"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}
